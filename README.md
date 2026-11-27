@@ -1,21 +1,21 @@
-# 👋 Hi, I'm Mubeen Ahmad
+# Hi, I'm Mubeen Ahmad
 
-🎓 AI & Machine Learning Student  
-💻 Python Enthusiast  
-🔬 Exploring Quantum Machine Learning
-
----
-
-## 🧠 About Me
-
-- 🌱 I’m currently learning Python for AI & ML
-- 🔍 Exploring libraries like NumPy, Pandas, and Scikit-learn
-- 💡 Passionate about learning deeply and sharing my journey
-- 🚀 Future dream: To research Quantum Machine Learning
+ AI & Machine Learning Student  
+ Python Enthusiast  
+ Exploring Quantum Machine Learning
 
 ---
 
-## 🧰 Tech Stack
+##  About Me
+
+-  I’m currently learning Python for AI & ML
+-  Exploring libraries like NumPy, Pandas, and Scikit-learn
+-  Passionate about learning deeply and sharing my journey
+-  Future dream: To research Quantum Machine Learning
+
+---
+
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/Numpy-013243?logo=numpy&logoColor=white)  
@@ -24,11 +24,11 @@
 
 ---
 
-## 📂 Beginner Projects
+##  Beginner Projects
 
-- 🎲 Guess the Number (Python CLI)
-- 🔤 Hangman Game (Python CLI)
-- 📈 Simple Linear Regression
+-  Guess the Number (Python CLI)
+-  Hangman Game (Python CLI)
+-  Simple Linear Regression
 
 ---
 
